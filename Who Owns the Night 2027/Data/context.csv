@@ -1,0 +1,10 @@
+area,year,measure,value,source
+Hatfield,2011,population,9274,https://census2011.adrianfrith.com/place/799035080
+Hatfield,2011,households,4403,https://census2011.adrianfrith.com/place/799035080
+Hatfield,2011,age_15_19,1859,https://census2011.adrianfrith.com/place/799035080
+Hatfield,2011,age_20_24,5284,https://census2011.adrianfrith.com/place/799035080
+Hatfield,2011,age_25_29,837,https://census2011.adrianfrith.com/place/799035080
+Hatfield,2026,venue_customer_income,,not observed
+Hatfield,2011,individual_age18_64_no_monthly_income_pct,41.8,https://www.tshwane.gov.za/wp-content/uploads/2026/02/Sep-25-Hatfield-Precinct-Plan-08092025-Response-to-Water-Comments.pdf
+Hatfield,2011,individual_age18_64_income_not_applicable_pct,31.5,https://www.tshwane.gov.za/wp-content/uploads/2026/02/Sep-25-Hatfield-Precinct-Plan-08092025-Response-to-Water-Comments.pdf
+Hillcrest,2011,individual_age18_64_no_monthly_income_pct,46.1,https://www.tshwane.gov.za/wp-content/uploads/2026/02/Sep-25-Hatfield-Precinct-Plan-08092025-Response-to-Water-Comments.pdf
